@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.personal.md
+*.personal.*
+deploy.mjs
+test*.mjs
+check*.mjs
+fix*.mjs
+slow.mjs
+spec.mjs
+migrate.mjs
+*.zip
+.opencode/
+.servethepeople/

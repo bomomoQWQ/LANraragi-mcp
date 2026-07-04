@@ -1,0 +1,24 @@
+{
+  "name": "lanraragi-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for LANraragi API",
+  "type": "module",
+  "main": "dist/stdio.js",
+  "bin": {
+    "lanraragi-mcp": "dist/stdio.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/stdio.js",
+    "start:http": "node dist/http.js",
+    "dev": "tsc && node dist/stdio.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "^2.0.0-beta.2",
+    "@modelcontextprotocol/server": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
